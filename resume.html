@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="main.js" defer></script>
+	<script src="script.js" defer></script>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="assets/icons8-cute-62.png">
+	<title>CodebySashka</title>
+</head>
+
+<body>
+	<script>
+		(function () {
+			if (localStorage.getItem('theme') === 'pink') {
+				document.body.classList.add('pink-theme');
+			}
+		})();
+	</script>
+
+	<div id="theme-toggle" class="strawberry-btn">
+		<img src="assets/icons8-strawberry-50.png" alt="Переключить тему">
+	</div>
+	<div class="container">
+		<header>
+			<div class="banner" id="main-banner"></div>
+			<nav class="navbar">
+				<ul>
+					<li><a href="index.html" class="click-effect">Главная</a></li>
+					<li><a href="portfolio.html" class="click-effect">Портфолио</a></li>
+					<li><a href="resume.html" class="click-effect">Резюме</a></li>
+					<li><a href="contacts.html" class="click-effect">Контакты</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="content">
+			<section class="single-card bigger-page">
+				<h2 class="card-header">Мое резюме</h2>
+				<hr>
+				<div class="resume-wrapper">
+					<iframe src="assets/resume.pdf" width="100%" height="100%">
+						Ваш браузер не поддерживает просмотр PDF.
+						<a href="assets/resume.pdf" class="click-effect">Скачайте его здесь</a>.
+					</iframe>
+				</div>
+				<div class="download-section">
+					<p>Не отображается?</p>
+					<a href="assets/resume.pdf" target="_blank" class="download-btn click-effect">Скачать PDF файл</a>
+				</div>
+			</section>
+		</main>
+	</div>
+</body>
+</html>

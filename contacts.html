@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="main.js" defer></script>
+	<script src="script.js" defer></script>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="assets/icons8-cute-62.png">
+	<title>CodebySashka</title>
+</head>
+
+<body>
+	<script>
+		(function () {
+			if (localStorage.getItem('theme') === 'pink') {
+				document.body.classList.add('pink-theme');
+			}
+		})();
+	</script>
+
+	<div id="theme-toggle" class="strawberry-btn">
+		<img src="assets/icons8-strawberry-50.png" alt="Переключить тему">
+	</div>
+	<div class="container">
+		<header>
+			<div class="banner" id="main-banner"></div>
+			<nav class="navbar">
+				<ul>
+					<li><a href="index.html" class="click-effect">Главная</a></li>
+					<li><a href="portfolio.html" class="click-effect">Портфолио</a></li>
+					<li><a href="resume.html" class="click-effect">Резюме</a></li>
+					<li><a href="contacts.html" class="click-effect">Контакты</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="content">
+			<section class="single-card">
+				<h2 class="card-header">Мои соцсети</h2>
+				<hr>
+				<div class="contact-body">
+					<p>Пишите мне в любое время! Я отвечаю быстро.</p>
+					<ul class="social-list">
+						<li>
+							<a href="https://t.me/saosulka" target="_blank" class="click-effect">
+								<img src="assets/icons8-телеграм-50.png" alt="tg">
+								<span>Telegram</span>
+							</a>
+						</li>
+
+						<li>
+							<a href="https://github.com/codebysashka" target="_blank" class="click-effect">
+								<img src="assets/icons8-github-50.png" alt="git">
+								<span>GitHub</span>
+							</a>
+						</li>
+
+						<li>
+							<a href="https://mail.google.com/mail/?view=cm&fs=1&to=aleksajfelix@gmail.com" target="_blank"
+								class="click-effect">
+								<img src="assets/icons8-gmail-50 (1).png" alt="mail">
+								<span>Написать на почту</span>
+							</a>
+						</li>
+
+						<!-- <li>
+							<a href="" target="_blank" class="click-effect">
+								<img src="assets/icons8-vk-50.png" alt="vk">
+								<span>Vkontakte</span>
+							</a>
+						</li> -->
+					</ul>
+				</div>
+			</section>
+		</main>
+	</div>
+</body>
+</html>

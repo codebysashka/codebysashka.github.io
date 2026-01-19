@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="script.js" defer></script>
+	<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="assets/icons8-cute-62.png">
+	<title>CodebySashka</title>
+</head>
+
+<body>
+	<script>
+		// проверка темы
+		(function () {
+			if (localStorage.getItem('theme') === 'pink') {
+				document.body.classList.add('pink-theme');
+			}
+		})();
+	</script>
+
+	<div id="theme-toggle" class="strawberry-btn">
+		<img src="assets/icons8-strawberry-50.png" alt="Переключить тему">
+	</div>
+	<div class="container">
+		<header>
+			<div class="banner" id="main-banner"></div>
+			<nav class="navbar">
+				<ul>
+					<li><a href="index.html" class="click-effect">Главная</a></li>
+					<li><a href="portfolio.html" class="click-effect">Портфолио</a></li>
+					<li><a href="resume.html" class="click-effect">Резюме</a></li>
+					<li><a href="contacts.html" class="click-effect">Контакты</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main class="content">
+			<div class="left-container">
+				<div class="image">
+					<img src="" alt="" id="profile-gif">
+				</div>
+				<section class="skills">
+					<h2 class="card-header">Навыки</h2>
+					<ul class="skills__list">
+						<li class="skills__item">
+							<img src="assets/html.png" alt="" class="skills__icon">
+							<span>HTML5</span>
+						</li>
+						<li class="skills__item">
+							<img src="assets/css.png" alt="" class="skills__icon">
+							<span>CSS</span>
+						</li>
+						<li class="skills__item">
+							<img src="assets/js.png" alt="" class="skills__icon">
+							<span>JavaScript</span>
+						</li>
+						<li class="skills__item">
+							<img src="assets/icons8-git-50.png" alt="" class="skills__icon">
+							<span>Git/GitHub</span>
+						</li>
+						<li class="skills__item">
+							<img src="assets/icons8-react-native-50.png" alt="" class="skills__icon">
+							<span>React</span>
+						</li>
+					</ul>
+				</section>
+			</div>
+			<section class="about-me single-card">
+				<h2 class="card-header">Обо мне...</h2>
+				<hr>
+				<div class="card-body">
+					<img src="assets/cat2.gif" alt="">
+					<p>
+						<b>Привет! Меня зовут Александра.</b><br>
+						Я — начинающий Frontend-разработчик, увлеченный созданием удобных и функциональных веб-интерфейсов.
+					</p>
+					<p>
+						В веб-разработке я ценю порядок и логику. Мой подход основан на написании чистого, поддерживаемого
+						кода и внимании к пользовательскому опыту (UX). Я не просто верстаю макеты, а стараюсь понять, как
+						пользователь будет взаимодействовать с продуктом, чтобы сделать это взаимодействие максимально
+						комфортным.
+					</p>
+					<ul class="about-me__list"><b>Мои ключевые навыки:</b>
+						<li>Разработка адаптивных интерфейсов (HTML5, CSS3, Flexbox/Grid).</li>
+						<li>Программирование логики на JavaScript (ES6+).</li>
+						<li>Создание SPA-приложений на React.</li>
+						<li>Работа с системой контроля версий Git.</li>
+						<li>Уровень английского языка — B1 (чтение технической документации).</li>
+					</ul>
+					<p>
+						Я обладаю аналитическим складом ума, умею работать с большими объемами информации и быстро осваиваю
+						новые технологии. Ответственно подхожу к дедлайнам и нацелена на качественный результат.
+					</p>
+					<p>
+						<b>Статус:</b> Готова к старту карьеры и открыта для предложений (Full-time / Стажировка).
+					</p>
+				</div>
+			</section>
+		</main>
+
+	</div>
+</body>
+</html>
