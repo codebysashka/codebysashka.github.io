@@ -391,7 +391,7 @@ hr {
 
 .project-preview img {
 	width: 100%;
-	height: auto;
+	height: 600px;
 	display: block;
 	transition: transform 0.5s ease;
 }
@@ -583,6 +583,7 @@ hr {
 	.container {
 		width: 85%;
 	}
+
 	.left-container {
 		margin-left: 50px;
 	}
@@ -592,10 +593,12 @@ hr {
 	.container {
 		width: 92%;
 	}
+
 	.left-container {
 		margin-left: 0;
 		margin-right: 20px;
 	}
+
 	.navbar a {
 		width: 180px;
 		font-size: 1.4em;
@@ -607,12 +610,14 @@ hr {
 		flex-direction: column;
 		align-items: center;
 	}
+
 	.left-container {
 		width: 100%;
 		margin-right: 0;
 		margin-bottom: 30px;
 		align-items: center;
 	}
+
 	/* .about-me {
 		width: 100%;
 	} */
@@ -621,14 +626,17 @@ hr {
 		justify-content: center;
 		gap: 15px;
 	}
+
 	.navbar a {
 		width: calc(50% - 15px);
 		min-width: 150px;
 	}
+
 	.project-item {
 		flex-direction: column;
 		text-align: center;
 	}
+
 	/* .project-preview {
 		width: 100%;
 	} */
@@ -642,38 +650,53 @@ hr {
 		width: 95%;
 		padding: 10px;
 	}
+
 	.navbar a {
 		width: 100%;
 		font-size: 1.2em;
 	}
+
 	.image {
 		width: 200px;
 		height: 200px;
 	}
+
 	.image img {
 		width: 180px;
 		height: 180px;
 	}
+
 	.banner {
 		height: 70px;
 		background-size: cover;
 	}
+
 	.card-body {
 		padding: 15px 20px;
 	}
+
 	.skills__list {
 		gap: 10px;
 	}
+
 	.skills__item {
 		width: 65px;
 	}
+
 	.project-item {
 		padding: 0 10px;
 	}
+
 	.project-preview {
-		width: 100% !important;
+		width: 100%;
 		margin-top: 15px;
 	}
+
+	.project-preview img {
+		height: auto;
+		aspect-ratio: 4 / 3;
+	}
+
 	.strawberry-btn {
 		top: 10px;
 		right: 10px;
@@ -685,6 +708,7 @@ hr {
 	.navbar a {
 		font-size: 1.1em;
 	}
+
 	.card-header {
 		font-size: 1em;
 	}
